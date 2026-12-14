@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>jasper - Brisik kontol</title>
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="jasper - Brisik kontol" />
+    <meta property="og:description" content="Kunjungi Bio Link jasper untuk akses ke semua media sosial." />
+    <meta property="og:image" content="profile.jpg" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Rajdhani:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- FontAwesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        orbitron: ['Orbitron', 'sans-serif'],
+                        rajdhani: ['Rajdhani', 'sans-serif'],
+                    },
+
+                    colors: {
+                        mono: {
+                            dark: '#080808',
+                            card: '#121212',
+                            border: '#2a2a2a',
+                            light: '#e5e5e5',
+                            silver: '#a3a3a3'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+
+        /* ========================================= */
+        /* FONT ZENZAI ITACHA */
+        /* ========================================= */
+
+        @font-face {
+            font-family: 'Achafex';
+
+            src:
+                url('Achafexp.ttf') format('truetype');
+
+            font-weight: normal;
+            font-style: normal;
+
+            font-display: swap;
+        }
+
+
+        /* ========================================= */
+        /* BODY */
+        /* ========================================= */
+
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Rajdhani', sans-serif;
+            overflow-x: hidden;
+            user-select: none;
+        }
+
+
+        /* ========================================= */
+        /* VARWAA - EXTRA SHINY ANIMATION */
+        /* ========================================= */
+
+        .varwaa-name {
+            position: relative;
+            display: inline-block;
+
+            /* FONT ZENZAI ITACHA */
+            font-family: 'Achafex', cursive;
+
+            font-weight: normal;
+
+            background: linear-gradient(
+                110deg,
+                #666666 0%,
+                #ffffff 15%,
+                #ffffff 28%,
+                #8a8a8a 38%,
+                #ffffff 50%,
+                #ffffff 62%,
+                #777777 75%,
+                #ffffff 88%,
+                #666666 100%
+            );
+
+            background-size: 300% auto;
+
+            color: transparent;
+
+            background-clip: text;
+            -webkit-background-clip: text;
+
+            text-shadow:
+                0 0 5px rgba(255, 255, 255, 0.5),
+                0 0 12px rgba(255, 255, 255, 0.4),
+                0 0 25px rgba(255, 255, 255, 0.25);
+
+            animation:
+                varwaaShimmer 2.5s linear infinite;
+        }
+
+
+        @keyframes varwaaShimmer {
+
+            0% {
+                background-position: 300% center;
+
+                text-shadow:
+                    0 0 5px rgba(255, 255, 255, 0.4),
+                    0 0 12px rgba(255, 255, 255, 0.3),
+                    0 0 25px rgba(255, 255, 255, 0.2);
+            }
+
+            25% {
+                text-shadow:
+                    0 0 8px rgba(255, 255, 255, 0.8),
+                    0 0 20px rgba(255, 255, 255, 0.7),
+                    0 0 40px rgba(255, 255, 255, 0.45);
+            }
+
+            50% {
+                background-position: 50% center;
+
+                text-shadow:
+                    0 0 12px rgba(255, 255, 255, 1),
+                    0 0 28px rgba(255, 255, 255, 0.85),
+                    0 0 55px rgba(255, 255, 255, 0.55);
+            }
+
+            75% {
+                text-shadow:
+                    0 0 8px rgba(255, 255, 255, 0.8),
+                    0 0 20px rgba(255, 255, 255, 0.7),
+                    0 0 40px rgba(255, 255, 255, 0.45);
+            }
+
+            100% {
+                background-position: -100% center;
+
+                text-shadow:
+                    0 0 5px rgba(255, 255, 255, 0.4),
+                    0 0 12px rgba(255, 255, 255, 0.3),
+                    0 0 25px rgba(255, 255, 255, 0.2);
+            }
+        }
+
+
+        /* ========================================= */
+        /* SOCIAL MEDIA LOGO SHIMMER */
+        /* ========================================= */
+
+        .social-logo {
+            position: relative;
+            display: inline-flex;
+
+            color: #8a8a8a;
+
+            isolation: isolate;
+
+            transition:
+                transform 0.35s ease,
+                filter 0.35s ease,
+                color 0.35s ease;
+
+            animation:
+                logoFloat 4s ease-in-out infinite;
+        }
+
+
+        .social-logo::after {
+            content: "";
+
+            position: absolute;
+
+            inset: -12px;
+
+            pointer-events: none;
+
+            z-index: -1;
+
+            opacity: 0;
+
+            background:
+                radial-gradient(
+                    ellipse at center,
+                    rgba(255, 255, 255, 0.65) 0%,
+                    rgba(255, 255, 255, 0.25) 25%,
+                    rgba(255, 255, 255, 0.08) 45%,
+                    transparent 70%
+                );
+
+            filter: blur(7px);
+
+            animation:
+                logoGlow 3.2s ease-in-out infinite;
+        }
+
+
+        .social-logo i {
+            position: relative;
+
+            color: transparent;
+
+            background:
+                linear-gradient(
+                    115deg,
+                    #555555 0%,
+                    #777777 30%,
+                    #ffffff 43%,
+                    #ffffff 48%,
+                    #777777 56%,
+                    #555555 100%
+                );
+
+            background-size: 350% 100%;
+
+            background-position: 250% center;
+
+            background-clip: text;
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+            filter:
+                drop-shadow(
+                    0 0 3px
+                    rgba(255,255,255,0.15)
+                );
+
+            animation:
+                logoShine 3.2s linear infinite;
+
+            transition:
+                filter 0.35s ease,
+                transform 0.35s ease;
+        }
+
+
+        @keyframes logoShine {
+
+            0% {
+                background-position: 250% center;
+
+                filter:
+                    drop-shadow(
+                        0 0 2px
+                        rgba(255,255,255,0.15)
+                    );
+            }
+
+            35% {
+                background-position: 100% center;
+
+                filter:
+                    drop-shadow(
+                        0 0 4px
+                        rgba(255,255,255,0.25)
+                    );
+            }
+
+            50% {
+                background-position: 50% center;
+
+                filter:
+                    drop-shadow(
+                        0 0 10px
+                        rgba(255,255,255,0.85)
+                    )
+                    drop-shadow(
+                        0 0 22px
+                        rgba(255,255,255,0.45)
+                    );
+            }
+
+            65% {
+                background-position: 0% center;
+
+                filter:
+                    drop-shadow(
+                        0 0 5px
+                        rgba(255,255,255,0.35)
+                    );
+            }
+
+            100% {
+                background-position: -150% center;
+
+                filter:
+                    drop-shadow(
+                        0 0 2px
+                        rgba(255,255,255,0.15)
+                    );
+            }
+        }
+
+
+        @keyframes logoGlow {
+
+            0% {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+
+            35% {
+                opacity: 0.05;
+            }
+
+            50% {
+                opacity: 0.8;
+                transform: scale(1.05);
+            }
+
+            65% {
+                opacity: 0.1;
+            }
+
+            100% {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+        }
+
+
+        @keyframes logoFloat {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-3px);
+            }
+        }
+
+
+        .social-logo:nth-child(1) {
+            animation-delay: 0s;
+        }
+
+        .social-logo:nth-child(1) i {
+            animation-delay: 0s;
+        }
+
+        .social-logo:nth-child(1)::after {
+            animation-delay: 0s;
+        }
+
+
+        .social-logo:nth-child(2) {
+            animation-delay: 0.7s;
+        }
+
+        .social-logo:nth-child(2) i {
+            animation-delay: 0.7s;
+        }
+
+        .social-logo:nth-child(2)::after {
+            animation-delay: 0.7s;
+        }
+
+
+        .social-logo:nth-child(3) {
+            animation-delay: 1.4s;
+        }
+
+        .social-logo:nth-child(3) i {
+            animation-delay: 1.4s;
+        }
+
+        .social-logo:nth-child(3)::after {
+            animation-delay: 1.4s;
+        }
+
+
+        .social-logo:nth-child(4) {
+            animation-delay: 2.1s;
+        }
+
+        .social-logo:nth-child(4) i {
+            animation-delay: 2.1s;
+        }
+
+        .social-logo:nth-child(4)::after {
+            animation-delay: 2.1s;
+        }
+
+
+        .social-logo:hover {
+            transform:
+                translateY(-5px)
+                scale(1.12);
+
+            color: #ffffff;
+        }
+
+
+        .social-logo:hover i {
+            filter:
+                drop-shadow(
+                    0 0 8px
+                    rgba(255,255,255,0.9)
+                )
+                drop-shadow(
+                    0 0 20px
+                    rgba(255,255,255,0.6)
+                );
+
+            transform: scale(1.08);
+        }
+
+
+        .social-logo:hover::after {
+            opacity: 1;
+        }
+
+
+        /* ========================================= */
+        /* VIDEO BACKGROUND */
+        /* ========================================= */
+
+        #bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+
+            width: 100vw;
+            height: 100vh;
+
+            object-fit: cover;
+
+            z-index: 0;
+
+            opacity: 0.45;
+
+            filter:
+                grayscale(100%)
+                contrast(110%);
+
+            transition:
+                opacity 0.5s ease;
+        }
+
+
+        /* ========================================= */
+        /* DARK VIGNETTE */
+        /* ========================================= */
+
+        .bg-overlay {
+            position: fixed;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 100%;
+
+            background:
+                radial-gradient(
+                    circle at center,
+                    rgba(5, 5, 5, 0.5) 0%,
+                    rgba(5, 5, 5, 0.95) 100%
+                );
+
+            z-index: 1;
+
+            pointer-events: none;
+        }
+
+
+        /* ========================================= */
+        /* SCANLINES */
+        /* ========================================= */
+
+        .scanlines {
+            position: fixed;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+            height: 100%;
+
+            pointer-events: none;
+
+            background:
+                linear-gradient(
+                    rgba(18, 16, 16, 0) 50%,
+                    rgba(0, 0, 0, 0.4) 50%
+                );
+
+            background-size: 100% 4px;
+
+            z-index: 2;
+
+            opacity: 0.3;
+        }
+
+
+        /* ========================================= */
+        /* CYBER CARD */
+        /* ========================================= */
+
+        .cyber-card {
+            background: rgba(18, 18, 18, 0.75);
+
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .cyber-card:hover {
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+
+        /* ========================================= */
+        /* CLICK SPARK */
+        /* ========================================= */
+
+        .click-spark {
+            position: absolute;
+
+            pointer-events: none;
+
+            width: 8px;
+            height: 8px;
+
+            border-radius: 50%;
+
+            background: #ffffff;
+
+            box-shadow:
+                0 0 10px #ffffff,
+                0 0 18px #a3a3a3;
+
+            animation:
+                sparkFade 0.6s linear forwards;
+
+            z-index: 99;
+        }
+
+
+        @keyframes sparkFade {
+
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(3.5);
+                opacity: 0;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body
+    class="min-h-screen flex flex-col items-center justify-between p-4 sm:p-6 relative"
+>
+
+
+    <!-- ========================================= -->
+    <!-- BACKGROUND MUSIC - AUTOPLAY -->
+    <!-- ========================================= -->
+
+    <audio
+        id="bg-audio"
+        autoplay
+        loop
+    >
+
+        <source
+            src="nopen.mp3"
+            type="audio/mpeg"
+        >
+
+    </audio>
+
+
+    <!-- ========================================= -->
+    <!-- VIDEO BACKGROUND -->
+    <!-- ========================================= -->
+
+    <video
+        id="bg-video"
+        autoplay
+        loop
+        muted
+        playsinline
+        poster="https://placehold.co/1920x1080/050505/222222?text=Wallpaper"
+    >
+
+        <source
+            src="maalay2.mp4"
+            type="video/mp4"
+        >
+
+    </video>
+
+
+    <!-- ========================================= -->
+    <!-- FALLBACK CANVAS -->
+    <!-- ========================================= -->
+
+    <canvas
+        id="fallback-canvas"
+        class="fixed top-0 left-0 w-full h-full z-0 pointer-events-none opacity-30"
+    ></canvas>
+
+
+    <!-- ========================================= -->
+    <!-- OVERLAY -->
+    <!-- ========================================= -->
+
+    <div class="bg-overlay"></div>
+
+    <div class="scanlines"></div>
+
+
+    <!-- ========================================= -->
+    <!-- MAIN CONTENT -->
+    <!-- ========================================= -->
+
+    <main
+        class="w-full max-w-md z-10 flex flex-col items-center my-auto py-4"
+    >
+
+
+        <!-- ========================================= -->
+        <!-- PROFILE -->
+        <!-- ========================================= -->
+
+        <div
+            class="relative mb-6 text-center group"
+        >
+
+            <div
+                class="absolute -inset-1.5 rounded-full bg-gradient-to-r from-neutral-600 via-neutral-100 to-neutral-500 blur-md opacity-60 group-hover:opacity-100 transition duration-500"
+            ></div>
+
+
+            <!-- PROFILE IMAGE -->
+
+            <div
+                class="relative w-32 h-32 sm:w-36 sm:h-36 rounded-full overflow-hidden border-2 border-neutral-400 bg-neutral-900 shadow-2xl"
+            >
+
+                <img
+                    src="ipon.jpeg"
+                    alt="Foto Profil Varwaa"
+
+                    class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-105"
+                >
+
+            </div>
+
+        </div>
+
+
+        <!-- ========================================= -->
+        <!-- STREAMER NAME -->
+        <!-- ========================================= -->
+
+        <div
+            class="text-center mb-8"
+        >
+
+            <h1
+                class="varwaa-name text-4xl sm:text-5xl tracking-wider"
+            >
+                Varwaa
+            </h1>
+
+        </div>
+
+
+        <!-- ========================================= -->
+        <!-- SOCIAL MEDIA LOGOS -->
+        <!-- ========================================= -->
+
+        <div
+            class="w-full flex items-center justify-center gap-6 sm:gap-8 mb-8"
+        >
+
+
+            <!-- TikTok -->
+
+            <a
+                href="https://www.tiktok.com/@dwadhy"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="TikTok"
+                aria-label="TikTok"
+
+                class="social-logo"
+            >
+
+                <i
+                    class="fa-brands fa-tiktok text-3xl sm:text-4xl"
+                ></i>
+
+            </a>
+
+
+            <!-- Instagram -->
+
+            <a
+                href="https://www.instagram.com/dwadhy_?igsh=c280YnVqaXN6cW42&utm_source=qr"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Instagram"
+                aria-label="Instagram"
+
+                class="social-logo"
+            >
+
+                <i
+                    class="fa-brands fa-instagram text-3xl sm:text-4xl"
+                ></i>
+
+            </a>
+
+
+            <!-- Facebook -->
+
+            <a
+                href="https://www.facebook.com/profile.php?id=61563674347607&mibextid=wwXIfr"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Facebook"
+                aria-label="Facebook"
+
+                class="social-logo"
+            >
+
+                <i
+                    class="fa-brands fa-facebook text-3xl sm:text-4xl"
+                ></i>
+
+            </a>
+
+
+            <!-- Discord -->
+
+            <a
+                href="https://discord.gg/UrVv9yjz"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Discord"
+                aria-label="Discord"
+
+                class="social-logo"
+            >
+
+                <i
+                    class="fa-brands fa-discord text-3xl sm:text-4xl"
+                ></i>
+
+            </a>
+
+
+        </div>
+
+
+        <!-- ========================================= -->
+        <!-- QUICK SHARE -->
+        <!-- ========================================= -->
+
+        <div
+            class="w-full"
+        >
+
+            <div
+                class="grid grid-cols-3 gap-2"
+            >
+
+
+                <!-- WhatsApp -->
+
+                <button
+                    onclick="shareToPlatform('wa')"
+
+                    class="cyber-card py-2 px-3 rounded-xl text-xs font-orbitron text-neutral-300 hover:bg-neutral-800 border border-neutral-700 flex items-center justify-center gap-1.5 transition-all"
+                >
+
+                    <i
+                        class="fa-brands fa-whatsapp text-sm"
+                    ></i>
+
+                    WhatsApp
+
+                </button>
+
+
+                <!-- Twitter / X -->
+
+                <button
+                    onclick="shareToPlatform('tw')"
+
+                    class="cyber-card py-2 px-3 rounded-xl text-xs font-orbitron text-neutral-300 hover:bg-neutral-800 border border-neutral-700 flex items-center justify-center gap-1.5 transition-all"
+                >
+
+                    <i
+                        class="fa-brands fa-x-twitter text-sm"
+                    ></i>
+
+                    Twitter/X
+
+                </button>
+
+
+                <!-- Copy URL -->
+
+                <button
+                    onclick="copyToClipboard(window.location.href)"
+
+                    class="cyber-card py-2 px-3 rounded-xl text-xs font-orbitron text-neutral-300 hover:bg-neutral-800 border border-neutral-700 flex items-center justify-center gap-1.5 transition-all"
+                >
+
+                    <i
+                        class="fa-solid fa-link text-sm"
+                    ></i>
+
+                    Copy URL
+
+                </button>
+
+
+            </div>
+
+        </div>
+
+
+    </main>
+
+
+    <!-- ========================================= -->
+    <!-- FOOTER -->
+    <!-- ========================================= -->
+
+    <footer
+        class="w-full max-w-md z-10 text-center pt-6 pb-2"
+    >
+
+        <p
+            class="text-xs text-neutral-500 font-mono"
+        >
+            © 2026 Varwaa • TAMFAN
+        </p>
+
+    </footer>
+
+
+    <!-- ========================================= -->
+    <!-- TOAST -->
+    <!-- ========================================= -->
+
+    <div
+        id="toast"
+        class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden"
+    >
+
+        <div
+            class="cyber-card px-5 py-3 rounded-xl border border-neutral-400 bg-neutral-950 text-white font-orbitron text-xs flex items-center gap-3 shadow-2xl"
+        >
+
+            <i
+                class="fa-solid fa-circle-check text-neutral-200 text-base"
+            ></i>
+
+            <span id="toast-message">
+                Link berhasil disalin!
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- ========================================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ========================================= -->
+
+    <script>
+
+        // =============================================================
+        // BACKGROUND MUSIC AUTOPLAY
+        // =============================================================
+
+        const bgAudio =
+            document.getElementById('bg-audio');
+
+        bgAudio.volume = 0.7;
+
+
+        function startBackgroundMusic() {
+
+            bgAudio
+                .play()
+                .catch(() => {
+
+                    console.log(
+                        'Autoplay audio diblokir browser.'
+                    );
+
+                });
+
+        }
+
+
+        window.addEventListener(
+            'load',
+            () => {
+
+                startBackgroundMusic();
+
+            }
+        );
+
+
+        document.addEventListener(
+            'click',
+            () => {
+
+                if (bgAudio.paused) {
+
+                    bgAudio
+                        .play()
+                        .catch(() => {});
+
+                }
+
+            },
+            {
+                once: true
+            }
+        );
+
+
+        // =============================================================
+        // VIDEO BACKGROUND
+        // =============================================================
+
+        const bgVideo =
+            document.getElementById('bg-video');
+
+
+        bgVideo.addEventListener(
+            'error',
+            () => {
+
+                initFallbackCanvas();
+
+            }
+        );
+
+
+        // =============================================================
+        // FALLBACK CANVAS
+        // =============================================================
+
+        function initFallbackCanvas() {
+
+            const canvas =
+                document.getElementById(
+                    'fallback-canvas'
+                );
+
+            const ctx =
+                canvas.getContext('2d');
+
+
+            let w =
+                canvas.width =
+                window.innerWidth;
+
+            let h =
+                canvas.height =
+                window.innerHeight;
+
+
+            let particles =
+                Array.from(
+                    {
+                        length: 40
+                    },
+
+                    () => ({
+
+                        x:
+                            Math.random() * w,
+
+                        y:
+                            Math.random() * h,
+
+                        r:
+                            Math.random() * 2 + 0.5,
+
+                        color:
+                            '#ffffff',
+
+                        vx:
+                            (Math.random() - 0.5) * 0.5,
+
+                        vy:
+                            (Math.random() - 0.5) * 0.5
+
+                    })
+                );
+
+
+            function render() {
+
+                ctx.clearRect(
+                    0,
+                    0,
+                    w,
+                    h
+                );
+
+
+                particles.forEach(
+                    p => {
+
+                        p.x += p.vx;
+                        p.y += p.vy;
+
+
+                        if (
+                            p.x < 0 ||
+                            p.x > w
+                        ) {
+
+                            p.vx *= -1;
+
+                        }
+
+
+                        if (
+                            p.y < 0 ||
+                            p.y > h
+                        ) {
+
+                            p.vy *= -1;
+
+                        }
+
+
+                        ctx.beginPath();
+
+
+                        ctx.arc(
+                            p.x,
+                            p.y,
+                            p.r,
+                            0,
+                            Math.PI * 2
+                        );
+
+
+                        ctx.fillStyle =
+                            p.color;
+
+
+                        ctx.shadowBlur =
+                            6;
+
+
+                        ctx.shadowColor =
+                            '#ffffff';
+
+
+                        ctx.fill();
+
+                    }
+                );
+
+
+                requestAnimationFrame(
+                    render
+                );
+
+            }
+
+
+            render();
+
+
+            window.addEventListener(
+                'resize',
+                () => {
+
+                    w =
+                        canvas.width =
+                        window.innerWidth;
+
+                    h =
+                        canvas.height =
+                        window.innerHeight;
+
+                }
+            );
+
+        }
+
+
+        // =============================================================
+        // COPY URL
+        // =============================================================
+
+        function copyToClipboard(text) {
+
+            if (
+                navigator.clipboard &&
+                window.isSecureContext
+            ) {
+
+                navigator.clipboard
+                    .writeText(text)
+                    .then(
+                        () => {
+
+                            showToast(
+                                'Link berhasil disalin!'
+                            );
+
+                        }
+                    )
+                    .catch(
+                        () => {
+
+                            fallbackCopy(text);
+
+                        }
+                    );
+
+            } else {
+
+                fallbackCopy(text);
+
+            }
+
+        }
+
+
+        function fallbackCopy(text) {
+
+            const tempInput =
+                document.createElement(
+                    'input'
+                );
+
+
+            tempInput.value =
+                text;
+
+
+            document.body.appendChild(
+                tempInput
+            );
+
+
+            tempInput.select();
+
+
+            document.execCommand(
+                'copy'
+            );
+
+
+            document.body.removeChild(
+                tempInput
+            );
+
+
+            showToast(
+                'Link berhasil disalin!'
+            );
+
+        }
+
+
+        // =============================================================
+        // TOAST
+        // =============================================================
+
+        function showToast(message) {
+
+            const toast =
+                document.getElementById(
+                    'toast'
+                );
+
+
+            const messageElement =
+                document.getElementById(
+                    'toast-message'
+                );
+
+
+            messageElement.innerText =
+                message;
+
+
+            toast.classList.remove(
+                'hidden'
+            );
+
+
+            clearTimeout(
+                window.toastTimeout
+            );
+
+
+            window.toastTimeout =
+                setTimeout(
+                    () => {
+
+                        toast.classList.add(
+                            'hidden'
+                        );
+
+                    },
+                    2500
+                );
+
+        }
+
+
+        // =============================================================
+        // SHARE TO WHATSAPP / X
+        // =============================================================
+
+        function shareToPlatform(
+            platform
+        ) {
+
+            const currentUrl =
+                encodeURIComponent(
+                    window.location.href
+                );
+
+
+            const text =
+                encodeURIComponent(
+                    'Kunjungi Bio Link Streamer Varwaa!'
+                );
+
+
+            if (
+                platform === 'wa'
+            ) {
+
+                window.open(
+                    `https://api.whatsapp.com/send?text=${text}%20${currentUrl}`,
+                    '_blank'
+                );
+
+            }
+
+
+            else if (
+                platform === 'tw'
+            ) {
+
+                window.open(
+                    `https://twitter.com/intent/tweet?text=${text}&url=${currentUrl}`,
+                    '_blank'
+                );
+
+            }
+
+        }
+
+
+        // =============================================================
+        // CLICK SPARK
+        // =============================================================
+
+        function createSpark(
+            x,
+            y
+        ) {
+
+            const spark =
+                document.createElement(
+                    'div'
+                );
+
+
+            spark.className =
+                'click-spark';
+
+
+            spark.style.left =
+                `${x - 4}px`;
+
+
+            spark.style.top =
+                `${y - 4}px`;
+
+
+            document.body.appendChild(
+                spark
+            );
+
+
+            setTimeout(
+                () => {
+
+                    spark.remove();
+
+                },
+                600
+            );
+
+        }
+
+
+        window.addEventListener(
+            'click',
+            (e) => {
+
+                createSpark(
+                    e.clientX,
+                    e.clientY
+                );
+
+            }
+        );
+
+    </script>
+
+</body>
+</html>
